@@ -6,7 +6,7 @@ cd /work/src/
 mkdir compiler
 </pre>
 <br>
-2) Clone dfc files to "compiler" folder (git@github.com:InteractiveClouds/dfc.git)
+2) Clone dfc files to "compiler" folder (https://github.com/InteractiveClouds/dfc)
 <br>
 <pre>
 cd /work/src/compiler
