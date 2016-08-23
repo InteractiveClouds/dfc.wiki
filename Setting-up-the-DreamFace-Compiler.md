@@ -2,7 +2,7 @@ This page will guide you through the steps to set up the DreamFace compiler
 
 This procedure implies you already followed the steps to setup the DreamFace environment described in [Setting up the DreamFace Environment](https://github.com/InteractiveClouds/dfx/wiki/Setting-up-the-DreamFace-Environment) page.
 
-To setup the DreamFace compiler, follow these steps
+To setup the DreamFace compiler, follow these steps<br>
 1. Create "/work/src/compiler" folder
 <pre>
 cd /work/src/
