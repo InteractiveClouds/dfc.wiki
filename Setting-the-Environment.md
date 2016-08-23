@@ -58,7 +58,7 @@ dfc.init({
 6) Then you can run compiler with command:
 <br>
 <pre>
-node /work/run_scripts/run_dfc.js
+node /work/run_scripts/run_cmp.js
 </pre>
 <br>
 
