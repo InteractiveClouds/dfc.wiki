@@ -13,10 +13,11 @@ cd /work/src/compiler
 git clone git@github.com:InteractiveClouds/dfc.git .
 </pre>
 <br>
-3) Install node_modules
+3) Install node_modules and checkout "dev" branch
 <br>
 <pre>
 cd /work/src/compiler
+git checkout dev
 npm install
 </pre>
 <br>
